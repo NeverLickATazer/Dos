@@ -22,7 +22,7 @@ html,body{margin:0;background:#111;color:#eee;font-family:Arial,sans-serif;text-
 const player=document.getElementById("player");
 try{
  if(typeof window.Dos!=="function") throw new Error("js-dos did not load.");
- Dos(player,{pathPrefix:new URL("js-dos/emulators/",document.baseURI).href,url:"games/commander-keen-4.jsdos",autoStart:true,workerThread:false,offscreenCanvas:false,renderBackend:"canvas"});
+ Dos(player,{pathPrefix:new URL("js-dos/emulators/",document.baseURI).href,url:"games/commander-keen-4.jsdos",autoStart:true,workerThread:false,offscreenCanvas:false,renderBackend:"canvas",imageRendering:"pixelated"});
 }catch(e){
  player.innerHTML='<div style="padding:30px;color:#fff;font-family:monospace">ERROR: '+(e.message||e)+'</div>';
  console.error(e);
